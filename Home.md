@@ -1,5 +1,7 @@
 [Welcome to the piper-browser-extension wiki!](https://github.com/barionleg/piper-browser-extension/wiki/Home)
 
+# lokalt:  G:\EXTENSIONS_L_ATOM\TTS
+
 
 # [piper-browser-extension](https://chromewebstore.google.com/detail/piper-text-to-speech-voic/ppnfahcipommelgaapjalhooaeeblmeg)
 
